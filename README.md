@@ -6,6 +6,14 @@ Sentiflow is a two-stage IDS created through supervised, clustering, anomaly-det
 
 > Results use a fixed held-out split. Unknown attacks are approximated with leave-one-family-out tests; temporal and genuinely unseen attacks are still required for production validation.
 
+## 🚀 Live Demo
+
+Explore the deployed NETRA application:
+
+**[🌐 Launch NETRA – Live Application](https://netra-nids.streamlit.app/)**
+
+Experience the hybrid intrusion detection system through the interactive Streamlit interface.
+
 ## Architecture
 
 ```mermaid
